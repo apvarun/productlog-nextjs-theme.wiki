@@ -15,3 +15,7 @@ ProductLog is a NextJS theme for hosting your product's changelog.
 - Easy styling customization with Tailwind v2
 - Syntax highlighting
 - KaTeX support
+
+## Screenshot
+
+![ProductLog Theme Screenshot](https://github.com/apvarun/productlog-nextjs-theme/raw/main/screenshot.png)
